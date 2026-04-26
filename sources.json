@@ -1,0 +1,28 @@
+{
+    "news_sources": [
+        {
+            "name": "Dnevnik",
+            "url": "https://www.dnevnik.bg/",
+            "tag": "h3",
+            "class_name": "card-title"
+        },
+        {
+            "name": "Nova",
+            "url": "https://nova.bg/",
+            "tag": "a",
+            "class_name": "title"
+        },
+        {
+            "name": "bTV",
+            "url": "https://btvnovinite.bg/",
+            "tag": "h3",
+            "class_name": "title"
+        },
+        {
+            "name": "Fakti",
+            "url": "https://fakti.bg/bulgaria",
+            "tag": "span",
+            "class_name": "post-title"
+        }
+    ]
+}
